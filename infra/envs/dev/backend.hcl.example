@@ -1,0 +1,3 @@
+# Copy this file to backend.hcl (ignored by Git) and fill in your S3 state bucket:
+#   terraform init -backend-config=backend.hcl
+bucket = "tfstate-<YOUR_AWS_ACCOUNT_ID>-ap-south-1"
