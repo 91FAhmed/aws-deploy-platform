@@ -103,5 +103,9 @@ resource "aws_ecs_service" "app" {
     container_port   = 8000
   }
 
+  lifecycle {
+    ignore_changes = [task_definition]
+  }
+
   depends_on = [aws_lb_listener.http, aws_iam_role_policy.read_db_secret]
 }
