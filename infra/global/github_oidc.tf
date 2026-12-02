@@ -48,6 +48,8 @@ data "aws_iam_policy_document" "deploy" {
       "ecr:UploadLayerPart",
       "ecr:CompleteLayerUpload",
       "ecr:PutImage",
+      "ecr:BatchGetImage",
+      "ecr:GetDownloadUrlForLayer",
     ]
     resources = ["arn:aws:ecr:ap-south-1:${local.account_id}:repository/dev-demo-app"]
   }
