@@ -165,23 +165,27 @@ The dev stack is destroyed after every session. While it is running, the load ba
 
 Pipeline run, all steps green:
 
-![Pipeline run](docs/05-pipeline-run.png)
+<img width="1920" height="1985" alt="f0262347-ad16-483c-8ebf-a1eea282b85a" src="https://github.com/user-attachments/assets/8475f859-2693-4544-994f-6df650627318" />
+
 
 App answering through the load balancer:
 
-![App responding](docs/01-app-health-and-root.png)
+<img width="940" height="525" alt="3146b757-75c3-493d-a7cf-4378ddd9d9e4" src="https://github.com/user-attachments/assets/318383e7-6fe3-4516-afcb-b1806c80811b" />
+
 
 ECS service with a running task:
 
-![ECS task running](docs/02-ecs-running-task.png)
+<img width="956" height="900" alt="831897e9-ec9c-43ba-9661-0576fab60e22" src="https://github.com/user-attachments/assets/10e46210-640a-4ce1-a8c4-d4cca420a1d2" />
 
 Load balancer target group with a healthy target:
 
-![Healthy target](docs/03-target-group-healthy.png)
+<img width="949" height="905" alt="93f125d1-0055-4381-873d-4957962758ff" src="https://github.com/user-attachments/assets/488c8576-901a-4009-b03b-90dca5b47366" />
+
 
 App connected to the private database:
 
-![DB check](docs/04-db-check-connected.png)
+<img width="943" height="47" alt="51d8e0f7-9edb-48c4-b01f-0969079e407a" src="https://github.com/user-attachments/assets/670ab7dd-1ff3-4347-92d1-9d8a2fb93a31" />
+
 
 ## Problems I ran into
 
