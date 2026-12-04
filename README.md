@@ -165,8 +165,7 @@ The dev stack is destroyed after every session. While it is running, the load ba
 
 Pipeline run, all steps green:
 
-<img width="1200" height="750" alt="f0262347-ad16-483c-8ebf-a1eea282b85a" src="https://github.com/user-attachments/assets/8475f859-2693-4544-994f-6df650627318" />
-
+<img width="1920" height="1985" alt="jsx" src="https://github.com/user-attachments/assets/ac401478-0899-430c-b37c-98b541e10397" />
 
 App answering through the load balancer:
 
