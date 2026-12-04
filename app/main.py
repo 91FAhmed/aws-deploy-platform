@@ -19,7 +19,7 @@ def root():
 
 @app.get("/health")
 def health():
-    return {"status": "healthy"}
+    raise HTTPException(status_code=500, detail="broken on purpose")
 
 
 @app.get("/db-check")
